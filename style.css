@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+  
+}
+.navbar{
+   
+  padding: 20px;
+  margin-bottom: 5px;
+   
+}
+.navbar .start{
+    display: inline-block;
+    vertical-align: top;
+    width: 49.5%;
+    text-align: left;
+  
+}
+.navbar .icon{
+   
+   text-align: right;
+}
+.start .logo{
+    display: inline-block;
+    vertical-align: top;
+    width: 6%;
+    text-align: center;
+    
+}
+.social{
+  font-size: 20px;
+    
+}
+  .section01{
+    
+    background-image: url(Images/image03.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: red;
+    color: white;
+    
+   
+}
+.anchor{
+    border-radius: 10px;
+    background-color: white;
+    color: blueviolet;
+    padding: 5px;
+    
+}
+ .section01 .container .sec01{
+  margin: 25px;
+}
+.section01 .container{
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+.section02 .sec02{
+    display: inline-block;
+    vertical-align: top;
+    width: 49%;
+    padding: 35px;
+}
+
+a{
+    text-decoration: none;
+}
+.margin{
+    margin-bottom: 25px;
+}
+.anchor02{
+    border-radius: 10px;
+    padding: 7px;
+    background-color: black;
+    color: white;
+}
+.section03{
+    display: inline-block;
+    vertical-align: middle;
+    width: 49.85%;
+    color: white;
+     
+}
+.left{
+   padding-left: 120px;
+}
+
+.section03 img{
+    width: 100%;
+    position: left;
+   
+    
+}
+ .first{
+    background-color: blueviolet; 
+}
+.section04{
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+.section04 img{
+    width: 100%;
+}
+.section04 .mag_btm{
+    margin-bottom: 30px;
+    
+}
+.section04 h2{
+    margin-top: 20px;
+}
+.section04 a{
+background-color: blueviolet;
+color: white;
+}
+.section05{
+    background-color: blueviolet;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.item01{
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    margin-left: 53px;
+    margin-bottom: 30px;
+}
+.change{
+    margin-bottom: 20px;
+}
+.last01{
+    display: inline-block;
+    vertical-align: top;
+    width: 40%;
+    margin-bottom: 40px;
+    padding-left: 39px;
+}
+.last01 img{
+    width: 100%;
+    
+}
+.item02{
+     display: inline-block;
+    vertical-align: middle;
+    width: 40%;
+}
+.item03{
+    text-align: center;
+     margin-bottom: 30px;
+    
+}
+
+.item03 .anchor{
+    background-color: blueviolet;
+    color: white;
+   
+}
+
